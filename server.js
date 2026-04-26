@@ -1,7 +1,7 @@
 import express from "express";
 import cors from "cors";
 import { connectDB } from "./db.js";
-//import { handleChat } from "./chatbottest.js"; //chatbot
+import { handleChat } from "./chatbot.js"; //chatbot
 
 const app = express();
 app.use(express.json());
